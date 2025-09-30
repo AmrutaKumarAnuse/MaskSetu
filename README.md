@@ -41,4 +41,4 @@ python predict.py --image path/to/image.jpg
 - Matplotlib
 
 ## ✨ Author
-Developed by [Your Name]
+Developed by Amruta Anuse
