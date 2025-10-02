@@ -40,5 +40,3 @@ python predict.py --image path/to/image.jpg
 - NumPy
 - Matplotlib
 
-## ✨ Author
-Developed by Amruta Anuse
